@@ -7,7 +7,7 @@ var SHELL_WAIT = 1000;
 self.addEventListener('install', function (e) {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(function (c) {
-    return c.addAll(['./', 'manifest.json', 'icon-192.png', 'icon-180.png', 'coread.js?v=1.9.1-xz1103-xzm1103-rf1105-nv1109-st1205-pn1220-gn1220bc-bg1221g', 'peerjs.min.js', 'xk321.js?v=1.9.1-xz1103-xzm1103-rf1105-nv1109-st1205-pn1220-gn1220bc-bg1221g', 'xz2.js?v=xz1103-rf1105', 'xzm.js?v=xzm1103']).catch(function () { });
+    return c.addAll(['./', 'manifest.json', 'icon-192.png', 'icon-180.png', 'coread.js?v=1.9.1-xz1103-xzm1103-rf1105-nv1109-st1205-pn1220-gn1220bc-bg1221h', 'peerjs.min.js', 'xk321.js?v=1.9.1-xz1103-xzm1103-rf1105-nv1109-st1205-pn1220-gn1220bc-bg1221h', 'xz2.js?v=xz1103-rf1105', 'xzm.js?v=xzm1103']).catch(function () { });
   }));
 });
 
